@@ -91,7 +91,6 @@ Everything profiled for Livepeer is published on APIs.io rather than in this rep
 - [Livepeer React Player Component](https://apis.io/apis/livepeer/react-player/) — React video player component for HLS/WebRTC playback of Livepeer streams and assets, with customisable controls and access-control integration.
 - [Livepeer React Broadcast Component](https://apis.io/apis/livepeer/react-broadcast/) — React component for in-browser WebRTC broadcasting to a Livepeer live stream, with device selection and settings controls.
 - [Livepeer Asset API](https://apis.io/apis/livepeer/livepeer-asset-api/) — Operations related to asset/vod api
-- [Livepeer Generate API](https://apis.io/apis/livepeer/livepeer-generate-api/) — Operations related to AI generate api
 - [Livepeer Metrics API](https://apis.io/apis/livepeer/livepeer-metrics-api/) — Operations related to metrics api
 - [Livepeer Multistream API](https://apis.io/apis/livepeer/livepeer-multistream-api/) — Operations related to multistream api
 - [Livepeer Playback API](https://apis.io/apis/livepeer/livepeer-playback-api/) — Operations related to playback api
@@ -109,6 +108,7 @@ Everything profiled for Livepeer is published on APIs.io rather than in this rep
 - [Livepeer Staking API](https://apis.io/apis/livepeer/livepeer-staking-api/) — Token bonding and delegation operations
 - [Livepeer Status API](https://apis.io/apis/livepeer/livepeer-status-api/) — Node status and information
 - [Livepeer Access Control API](https://apis.io/apis/livepeer/livepeer-access-control-api/) — Operations related to access control/signing keys api
+- [Livepeer Generate API](https://apis.io/apis/livepeer/livepeer-generate-api/) — The Generate API from Livepeer, for generate.
 
 ### Published properties
 
@@ -136,16 +136,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Livepeer Agentic Access](https://apis.io/agentic-access/livepeer/livepeer-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (42)
 
 The data models the API reads and writes.
 
 - [Livepeer AI — Image-to-Video](https://apis.io/schemas/livepeer/livepeer-ai-image-to-video/)
 - [Livepeer AI — Text-to-Image](https://apis.io/schemas/livepeer/livepeer-ai-text-to-image/)
 - [Livepeer Asset](https://apis.io/schemas/livepeer/livepeer-asset/)
-- [Livepeer Stream](https://apis.io/schemas/livepeer/livepeer-stream/)
-- [Livepeer Task](https://apis.io/schemas/livepeer/livepeer-task/)
-- [Livepeer Webhook](https://apis.io/schemas/livepeer/livepeer-webhook/)
+- [asset-patch-payload](https://apis.io/schemas/livepeer/livepeer-asset-patch-payload/)
+- [Body_genImageToImage](https://apis.io/schemas/livepeer/livepeer-body-gen-image-to-image/)
+- [Body_genImageToImage](https://apis.io/schemas/livepeer/livepeer-body-gen-image-to-image-2/)
+- [Body_genImageToVideo](https://apis.io/schemas/livepeer/livepeer-body-gen-image-to-video-2/)
+- [Body_genSegmentAnything2](https://apis.io/schemas/livepeer/livepeer-body-gen-segment-anything2-2/)
+- [clip-payload](https://apis.io/schemas/livepeer/livepeer-clip-payload/)
+- [get-room-user-response](https://apis.io/schemas/livepeer/livepeer-get-room-user-response/)
+- [HardwareInformation](https://apis.io/schemas/livepeer/livepeer-hardware-information/)
+- [HardwareStats](https://apis.io/schemas/livepeer/livepeer-hardware-stats/)
+- [HealthCheck](https://apis.io/schemas/livepeer/livepeer-health-check/)
+- [multistream-target](https://apis.io/schemas/livepeer/livepeer-multistream-target/)
+- [multistream-target-patch-payload](https://apis.io/schemas/livepeer/livepeer-multistream-target-patch-payload/)
+- [new-asset-from-url-payload](https://apis.io/schemas/livepeer/livepeer-new-asset-from-url-payload/)
+- [new-asset-payload](https://apis.io/schemas/livepeer/livepeer-new-asset-payload/)
+- [new-stream-payload](https://apis.io/schemas/livepeer/livepeer-new-stream-payload/)
+- [NodeStatus](https://apis.io/schemas/livepeer/livepeer-node-status/)
+- [Orchestrator](https://apis.io/schemas/livepeer/livepeer-orchestrator/)
+- [playback-info](https://apis.io/schemas/livepeer/livepeer-playback-info/)
+- [ProtocolParameters](https://apis.io/schemas/livepeer/livepeer-protocol-parameters/)
+- [realtime-viewership-metric](https://apis.io/schemas/livepeer/livepeer-realtime-viewership-metric/)
+- [room](https://apis.io/schemas/livepeer/livepeer-room/)
+- [room-egress-payload](https://apis.io/schemas/livepeer/livepeer-room-egress-payload/)
+- …and 17 more published on APIs.io
 
 #### JSON Structure (2)
 
@@ -206,12 +226,13 @@ Postman and Open Collection request collections.
 - [Livepeer AI Runner](https://apis.io/collections/livepeer/postman-livepeer-ai-worker/)
 - …and 3 more published on APIs.io
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Livepeer — ai rules](https://apis.io/rules/livepeer/livepeer-ai-rules/)
 - [Livepeer — jsonschema rules](https://apis.io/rules/livepeer/livepeer-jsonschema-spectral-rules/)
+- [Livepeer API Rules](https://apis.io/rules/livepeer/livepeer-rules/)
 - [Livepeer — studio rules](https://apis.io/rules/livepeer/livepeer-studio-rules/)
 
 #### Security (2)
@@ -245,29 +266,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://livepeer.org/)
 - [Documentation](https://docs.livepeer.org/)
-- [API reference](https://docs.livepeer.org/api-reference)
+- [Getting started](https://docs.livepeer.org/v2/solutions/livepeer-studio/get-started/overview)
+- [API reference](https://docs.livepeer.org/network/reference/faq)
 - [Pricing](https://livepeer.studio/pricing)
-- [Changelog](https://docs.livepeer.org/changelog)
 - [Blog](https://livepeer.org/blog)
-- [Terms of service](https://www.livepeer.org/legal/terms-of-service)
-- [Privacy policy](https://www.livepeer.org/legal/privacy-policy)
+- [Terms of service](https://livepeer.org/terms-of-service)
+- [Privacy policy](https://livepeer.org/privacy-policy)
 - [GitHub](https://github.com/livepeer)
 - [Status](https://status.livepeer.studio)
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 53.2 |
+| Contract quality | 62.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 36.9 |
-| Access clarity | 22.4 |
+| Access clarity | 23.4 |
 
-**Agent readiness 26.2** — agent-aware
+**Agent readiness 27.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -278,7 +299,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -290,8 +311,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — AI & Biometrics
+**Regulatory alignment 10.8** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/livepeer/](https://apis.io/providers/livepeer/).
 
