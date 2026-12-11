@@ -226,6 +226,12 @@ Postman and Open Collection request collections.
 - [Livepeer AI Runner](https://apis.io/collections/livepeer/postman-livepeer-ai-worker/)
 - …and 3 more published on APIs.io
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Livepeer Access Control Api Overlay](https://apis.io/overlays/livepeer/livepeer-access-control-api-overlay/)
+
 #### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
